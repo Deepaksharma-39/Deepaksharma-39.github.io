@@ -19,9 +19,10 @@
   <circle cx="190" cy="180" r="54" fill="url(#accent)" />
   <text x="190" y="195" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#fff">DS</text>
   <text x="270" y="170" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#e6edf3">Deepak Sharma</text>
-  <text x="270" y="210" font-family="Inter, Arial, sans-serif" font-size="20" fill="#8b949e">App Development · CMS Optimization · AI Integration</text>
-  <text x="150" y="330" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="800" fill="#e6edf3">Create apps, optimize CMS,</text>
-  <text x="150" y="398" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="800" fill="#e6edf3">manage apps &amp; integrate AI</text>
-  <text x="150" y="468" font-family="Inter, Arial, sans-serif" font-size="24" fill="#8b949e">Custom Apps · Existing CMS · App Management · AI Automation</text>
+  <text x="270" y="210" font-family="Inter, Arial, sans-serif" font-size="20" fill="#8b949e">Senior Full-Stack &amp; AI Engineer · Founder, Liftvyne</text>
+  <text x="150" y="330" font-family="Inter, Arial, sans-serif" font-size="62" font-weight="800" fill="#e6edf3">Full-stack products</text>
+  <text x="150" y="398" font-family="Inter, Arial, sans-serif" font-size="62" font-weight="800" fill="#e6edf3">and AI agents that ship</text>
+  <text x="150" y="468" font-family="Inter, Arial, sans-serif" font-size="24" fill="#8b949e">React · Next.js · Node.js · TypeScript · LLM Agents</text>
   <rect x="150" y="500" width="312" height="6" rx="3" fill="url(#accent)" />
+  <text x="1050" y="510" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="20" fill="#2f81f7">deepaksharma-39.github.io</text>
 </svg>
